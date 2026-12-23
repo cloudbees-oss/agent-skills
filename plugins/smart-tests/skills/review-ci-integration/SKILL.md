@@ -19,6 +19,7 @@ Related Smart Tests skills, by point in the lifecycle:
 | Skill | When | Input |
 |-------|------|-------|
 | `assess-adoption-fit` | Pre-sales, before adopting Smart Tests at all | Target repo, no CLI usage yet |
+| `plan-pipeline-integration` | Before adding commands, to decide where they go and which options to use | Build, deploy, and test pipeline files |
 | **`review-ci-integration`** | Setup-time / PR review, CLI usage present or being added, no incident yet | CI config file(s) with `smart-tests`/`launchable` commands |
 | `diagnose-invalid-session` | Reactive, after the web app already shows "Invalid session" | Test session ID |
 | `flaky-tests` | After data is flowing, to investigate why tests became flaky | Workspace, optionally a test path |
