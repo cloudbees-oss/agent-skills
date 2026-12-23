@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Smart Tests Pipeline Integration"
+  short_description: "Plan where Smart Tests commands go in CI and CD"
+  default_prompt: "Use $plan-pipeline-integration to work out where the Smart Tests CLI commands belong in our build, deploy, and test pipelines."
